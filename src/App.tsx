@@ -1,26 +1,16 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/Home";
+import StepOne from "./pages/StepOne";
+import StepTwo from "./pages/StepTwo";
+import Summary from "./pages/Summary";
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/step-1" element={<StepOne />} />
+      <Route path="/step-2" element={<StepTwo />} />
+      <Route path="/summary" element={<Summary />} />
+    </Routes>
   );
 }
-
-export default App;

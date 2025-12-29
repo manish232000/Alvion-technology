@@ -44,3 +44,22 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+
+# Multi-Step Profile Form (React + Redux + TypeScript)
+
+## Features
+- Multi-page profile creation
+- Redux Toolkit state management
+- Edit & delete profiles
+- Type-safe implementation
+
+## Setup
+npm install
+npm start
+
+## Tech Stack
+- React
+- TypeScript
+- Redux Toolkit
+- React Router
